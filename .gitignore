@@ -1,0 +1,9 @@
+# morgan-declan2/dotfiles
+Thumbs.db
+.pytest_cache/
+*.swp
+.env.*.local
+tmp/
+.direnv/
+.DS_Store
+*.local
