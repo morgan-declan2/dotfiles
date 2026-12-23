@@ -1,0 +1,5 @@
+# dotfiles (morgan-declan2): Minimal dependencies, kept intentionally small.
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
